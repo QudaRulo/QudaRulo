@@ -31,8 +31,12 @@ selector &nbsp;&nbsp;&nbsp;  swarm  &nbsp;&nbsp;&nbsp; magentic one  &nbsp;&nbsp
 rag  &nbsp;&nbsp;&nbsp; file system  &nbsp;&nbsp;&nbsp; model fine-tuning
 
 
-## Vibe coder
+## Vibe something
 cc, codex, gemini, etc will build the world. the thing is in control.
+
+ai native builder
+
+The LLM Perpetual Motion Fallacy
 
 ## JOJO dreamer
 
